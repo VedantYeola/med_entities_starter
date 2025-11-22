@@ -1,0 +1,7 @@
+transformers>=4.41.0
+datasets>=2.20.0
+evaluate>=0.4.2
+seqeval>=1.2.2
+accelerate>=0.30.0
+torch>=2.2.0
+rapidfuzz>=3.8.0
